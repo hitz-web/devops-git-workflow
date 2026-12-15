@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DevOps Git Workflow</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center;
+      padding: 24px; font-family: system-ui, sans-serif;
+      color: #e8eefc; background: #101827;
+    }
+    main {
+      width: min(720px, 100%); padding: 36px; border-radius: 18px;
+      background: #1b2940; border: 1px solid #34445f;
+    }
+    h1 { margin-top: 0; }
+    p { color: #bdc9dc; line-height: 1.6; }
+    .branches { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 24px; }
+    .branch {
+      padding: 9px 14px; border-radius: 999px;
+      background: #263d5d; border: 1px solid #49678f;
+    }
+    footer { margin-top: 30px; color: #91a3bd; font-size: .9rem; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>DevOps Git Workflow</h1>
+    <p>A simple demonstration project for learning version control with Git and GitHub.</p>
+    <h2>Branching strategy</h2>
+    <p>Changes are developed in feature branches, integrated into dev, and promoted to main through pull requests.</p>
+    <div class="branches">
+      <span class="branch">main — stable</span>
+      <span class="branch">dev — integration</span>
+      <span class="branch">feature — development</span>
+    </div>
+    <footer>Task 4 · Version Control with Git</footer>
+  </main>
+</body>
+</html>

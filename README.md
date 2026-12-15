@@ -62,4 +62,5 @@ Add screenshots in a `screenshots/` folder showing:
 - Git tag `v1.0`.
 
 ## Author
-Add your name and internship details here before submitting.
+Hitesh
+
